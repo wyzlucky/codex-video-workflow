@@ -1,9 +1,11 @@
-# 来源与第三方组件
+# Provenance and third-party components
 
-本仓库是新编写的本地可运行版本；既有私有工作流交接资料用于识别步骤、验证需求及迁移边界。未将交接包中的 Python、TypeScript、测试、部署脚本、字体、图标、真实媒体、密钥、原始文档或原 Git 历史复制到本项目。
+This is a newly written portable implementation. Private workflow handoff material informed the processing steps, review needs and migration boundaries. The original handoff's source, tests, deployment configuration, fonts, icons, accounts, media archive and Git history are not redistributed here.
 
-本仓库的 MIT 许可只覆盖本仓库的新实现和文档，不授予任何原私有项目、服务名称、账户、模型、素材、声音或人物肖像的使用权。本仓库不代表原服务方，也不是其官方发行版。
+MIT applies to this repository's new code and documentation. It does not grant rights to the private upstream project, hosted services, accounts, models, source videos, voices or likenesses. This is not an official distribution of the private service.
 
-运行依赖 `imageio-ffmpeg`（BSD-2-Clause，见 https://github.com/imageio/imageio-ffmpeg）。FFmpeg 可由该包或使用者的系统提供；其构建和启用组件可能有不同许可证，参见 https://ffmpeg.org/legal.html。用户如再次分发依赖或打包可执行程序，应保留并核对相应组件的许可证。本项目源码 ZIP / Python wheel 不内嵌 FFmpeg 二进制文件。
+The runtime uses [imageio-ffmpeg](https://github.com/imageio/imageio-ffmpeg) (BSD-2-Clause) and either its bundled FFmpeg or a system FFmpeg. FFmpeg's build/components can carry different licenses: see [FFmpeg legal information](https://ffmpeg.org/legal.html). Source ZIPs and this project's wheel do not embed FFmpeg binaries. Redistributors must check and retain the applicable dependency notices.
 
-可选 OpenAI API 受其服务条款和数据政策约束；提供 API Key 不表示允许自动调用，本项目要求逐次明确确认。模型输出、第三方素材、字体和音视频的权利不因本仓库开源而改变。运行示例视频仅含程序合成图案与正弦音。另有用户单独提供的视频案例，其压缩预览与截图位于 docs/cases，受独立媒体说明约束，不纳入代码 MIT 许可，且不是本地 v0.1 的实际渲染结果。
+Optional OpenAI API use is subject to its service/data terms and potential charges. A key is not permission for an automatic call; each action requires explicit opt-in.
+
+The runnable demo is synthetic pictures and a sine wave. Separately approved reference media under `docs/cases` demonstrate the original private workflow and are not portable-v0.1 output. Those images and preview video have their own [media terms](docs/cases/LICENSE.txt), excluded from the code's MIT license. Third-party portraits, trademarks, fonts and other content retain their owners' rights.

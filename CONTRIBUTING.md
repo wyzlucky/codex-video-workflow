@@ -1,9 +1,9 @@
-# 参与改进
+# Contributing
 
-先安装 `python -m pip install -e .`，再运行 `python -m unittest discover -s tests -v`。
+Install with `python -m pip install -e .`, then run `python -m unittest discover -s tests -v`.
 
-提交问题时请说明 Python/操作系统/FFmpeg 版本、复现步骤及错误类别。请用合成素材复现，不要上传私密原片、逐字稿、账户截图、API Key 或含临时凭证的本地地址。
+Report your operating system, Python/FFmpeg versions, reproduction steps and sanitized errors. Prefer synthetic media. Never attach private footage, transcripts, API keys, account screenshots or startup URLs containing access tokens.
 
-欢迎增加独立的模型适配、逐字对齐、字幕排版和可回放的剪辑审核。新增外部调用必须明确数据去向、费用以及人工确认方式，不以“配置了 Key”推断调用授权。
+Contributions improving alignment, caption layout, provider adapters and review are welcome. Every new external call must specify its data destination, potential charges and explicit opt-in. A configured key is not permission to call a service.
 
-提交代码应有权以本项目 MIT 许可贡献。引入第三方代码、字体、模型或素材时应注明来源与授权，不提交原私有服务代码或部署配置。
+Only submit work you are entitled to contribute under MIT. Record sources and permissions for third-party code, fonts, models and assets. Do not submit private upstream service code or deployment configuration.

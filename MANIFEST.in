@@ -1,4 +1,4 @@
-include LICENSE NOTICE.md README.md README.en.md AGENTS.md CONTRIBUTING.md SECURITY.md ROADMAP.md CHANGELOG.md .env.example .gitignore
+include LICENSE NOTICE.md README.md README.en.md README.zh-CN.md AGENTS.md CONTRIBUTING.md SECURITY.md ROADMAP.md CHANGELOG.md .env.example .gitignore
 recursive-include src/video_workflow/static *
 recursive-include docs *.md
 recursive-include examples *.json *.srt

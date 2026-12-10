@@ -1,12 +1,12 @@
-# 更新记录
+# Changelog
 
-## 0.1.0 — 首个公开候选版
+## 0.1.0 — initial public release
 
-- 新建不依赖原私有服务器的本地剪辑工作流。
-- 提供导入、复核、固定构图、字幕管理、文字分镜与 MP4 导出。
-- 加入原片哈希保护、方案版本校验和剪后字幕时间映射。
-- 提供四秒合成示例与 15 项本机检查。
-- 新增用户提供的原片/成片案例、24 秒对照和筛选后的截图。
-- 参考 FunClip、VideoLingo 和 Auto-Editor，补齐项目导航、能力范围、安装路径与迭代说明。
+- New portable editing workflow independent of the private hosting environment.
+- Local import, human review, static framing, subtitle management and MP4 export.
+- Source hashes, stale-plan protection and output-timeline caption mapping.
+- Four-second synthetic demo and 15 local checks.
+- Author-supplied source/edited reference, 24-second comparison and selected screenshots.
+- English-first documentation, Chinese manual, release notes and roadmap, informed by FunClip, VideoLingo and Auto-Editor.
 
-真实付费模型调用和 GitHub 远程检查尚需分别验证，不计作本机测试覆盖。
+Paid model calls are not covered by the local fixture tests. GitHub CI results must be verified separately.

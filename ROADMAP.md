@@ -1,29 +1,29 @@
-# 迭代方向
+# Roadmap
 
-以下是计划，不是当前功能承诺。新增付费模型、第三方素材或私有源码前，应先确认服务、费用和授权。
+Plans are not current feature promises. New paid services, assets and private upstream modules require their own authorization and validation.
 
-## v0.1：先让新用户跑通
+## v0.1 — make the first edit reproducible
 
-- [x] 本地界面与命令行
-- [x] 无需账户的合成示例
-- [x] 人工保留范围、原片保护与输出校验
-- [x] SRT 导入、编辑与剪后时间同步
-- [x] 明确确认的可选 AI 转写、英文翻译和文字分镜
-- [x] 一张原片和五张成片参考截图，区分现有能力与原工作流效果
-- [x] 中英文说明、许可证与自动检查配置
+- [x] Local browser UI and CLI
+- [x] Synthetic demo requiring no API account
+- [x] Explicit keep ranges, source protection and verified exports
+- [x] SRT import/editing and output-timeline mapping
+- [x] Opt-in transcription, English translation and text storyboards
+- [x] One source frame and five selected edited-reference frames
+- [x] English-first documentation with a Chinese manual, MIT license and CI configuration
 
-## 接下来：提升口播剪辑体验
+## Next — improve talking-head review
 
-- [ ] 逐字时间对齐与剪接点试听
-- [ ] 基于实际语音的重复/口误候选，保留人工确认
-- [ ] 更好的字幕长度、行数、安全区与字体测量
-- [ ] 可中断任务与重启后的恢复路径
+- [ ] Word alignment and cut-boundary listening
+- [ ] Evidence-based repetition/mistake suggestions with human approval
+- [ ] Subtitle line-length, safe-area and font measurement
+- [ ] Task cancellation and recovery after restart
 
-## 之后：逐步迁移视觉能力
+## Later — add visual composition incrementally
 
-- [ ] 章节导航
-- [ ] 可编辑信息卡片与人物小窗
-- [ ] 素材来源及授权记录
-- [ ] 局部修改与审核版本绑定
+- [ ] Chapter navigation
+- [ ] Editable information cards and picture-in-picture
+- [ ] Asset provenance and permission records
+- [ ] Version-bound local corrections and review
 
-每项功能应有可运行示例和实际媒体验收后，才移入已完成列表。多用户公网服务、声音克隆和自动平台发布不属于当前发布范围。
+Move a capability to the completed list only after a runnable example and actual media review. Multi-user public hosting, cloned voices and automatic platform publishing are outside this release.

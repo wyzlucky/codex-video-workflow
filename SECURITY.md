@@ -1,9 +1,9 @@
-# 安全与隐私
+# Security and privacy
 
-这是单机工具，只监听 127.0.0.1。临时访问凭证来自启动终端，不是账户密码；不要分享该地址或将服务直接暴露到公网。API Key 只从环境读取。
+This is a single-machine tool bound to 127.0.0.1. The startup URL includes a temporary access token: do not share it or expose the application publicly. API keys are read only from the local process environment.
 
-项目目录可能含私密视频、字幕和错误日志，请按自己的数据保留政策管理。`.gitignore` 不能保护曾经提交过的文件，发布前仍要检查待提交列表与历史。
+Project folders may contain private media, captions and logs. Keep them out of Git. `.gitignore` does not remove information already committed.
 
-发现凭证泄漏时，先去对应服务吊销/轮换，再清理仓库与历史；单纯删掉文件不足以撤销已泄漏凭证。
+If a credential is exposed, revoke/rotate it at the provider before cleaning the repository and its history. Deleting the current file does not revoke the secret.
 
-报告问题时提供不含秘密的复现步骤。项目尚无专用私密报告地址；不要在公开 Issue 中粘贴敏感内容。
+There is no dedicated private security-report address yet. Do not paste sensitive details into a public issue. Use sanitized reproduction steps and non-private fixtures.
