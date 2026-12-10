@@ -1,0 +1,9 @@
+{
+  "keep": [[0, 1.6], [2.2, 4]],
+  "aspect": "original",
+  "fit": "fit",
+  "captions": [
+    {"start": 0.2, "end": 1.4, "text": "这是本地剪辑示例", "english": "A local editing demo"},
+    {"start": 2.4, "end": 3.6, "text": "字幕随剪辑同步", "english": "Captions follow the edit"}
+  ]
+}
