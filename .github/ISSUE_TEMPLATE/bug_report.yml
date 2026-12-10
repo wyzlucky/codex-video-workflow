@@ -1,0 +1,26 @@
+name: Bug report
+description: Reproduce a problem without exposing private media or credentials.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Prefer the synthetic demo. Do not paste API keys, access-token URLs, private transcripts or customer media."
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Python and FFmpeg versions; whether AI was involved.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: Starting action, expected result and actual behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: Sanitized error
+      description: Remove credentials, account information and private paths first.
