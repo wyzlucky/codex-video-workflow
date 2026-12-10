@@ -6,3 +6,5 @@ recursive-include tests *.py
 recursive-include .github *.yml
 
 recursive-include docs/cases *.jpg *.mp4 *.json *.txt
+
+recursive-include .agents/skills *.md

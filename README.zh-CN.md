@@ -158,3 +158,7 @@ python -m unittest discover -s tests -v
 ## 许可与来源
 
 这个独立实现采用 [MIT License](LICENSE)。交接资料仅用于了解流程；原私有源码包、生产配置、素材、账户、第三方模型和字体不在本仓库中，也不受本仓库许可证重新授权。FFmpeg / imageio-ffmpeg 等依赖保留各自许可证；详见 [NOTICE.md](NOTICE.md)。
+
+## Codex Skill
+
+已提供 [codex-video-editing Skill](docs/SKILL.md)。在 Codex 中发送：“使用 skill-installer 安装 https://github.com/wyzlucky/codex-video-workflow/tree/main/.agents/skills/codex-video-editing”。下一轮对话即可调用 `$codex-video-editing`。需另外安装本地 Python 程序；不包含私人服务器、动画模板和克隆声音。
