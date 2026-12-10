@@ -26,7 +26,7 @@
 
 ## 真实案例：原片与成片对照
 
-![原片与成片：同一时间点的信息卡片效果对照](docs/cases/before-after.jpg)
+![原片与成片总览：1 张原片与 5 张成片](docs/cases/finished-gallery.jpg)
 
 [观看 24 秒同步对照](docs/cases/comparison-preview.mp4) · [查看原片与 5 张成片截图](docs/cases/FINISHED_GALLERY.md) · [案例说明](docs/CASES.md)
 

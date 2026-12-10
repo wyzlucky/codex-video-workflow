@@ -25,7 +25,7 @@ Silence analysis only proposes candidates. The application never assumes a quiet
 
 ## Reference case
 
-![Source and edited reference at the same timestamp](docs/cases/before-after.jpg)
+![Source vs. edited reference: one source frame and five edited frames](docs/cases/finished-gallery.jpg)
 
 [Watch the 24-second comparison](docs/cases/comparison-preview.mp4) · [One source frame and five edited frames](docs/cases/FINISHED_GALLERY.md) · [Case notes](docs/CASES.md)
 
