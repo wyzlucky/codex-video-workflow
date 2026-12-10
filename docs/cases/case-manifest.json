@@ -1,0 +1,84 @@
+{
+  "schema": "case-study/v1",
+  "case": "nvidia-part-one",
+  "relationship": "user-provided source and edited reference; not a render from the portable v0.1 app",
+  "sources": [
+    {
+      "filename": "11月25日 最新上级.mp4",
+      "sha256": "7c1f21041d692181fb40fa3b1eea906e84f7264a5a1cbd2884b2f9a1f838dd5a",
+      "bytes": 358866705,
+      "video_duration": 190.83333333333334,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    },
+    {
+      "filename": "英伟达上-中英字幕炫光版-1080p.mp4",
+      "sha256": "9369fd4a211c64c1b696c0c2de0f3d931bc63fd953347989914c0a58b39119a9",
+      "bytes": 87168922,
+      "video_duration": 190.83333333333334,
+      "width": 1080,
+      "height": 1920,
+      "fps": 30
+    }
+  ],
+  "preview": {
+    "start": 64,
+    "end": 88,
+    "duration": 24,
+    "audio": "edited reference audio only",
+    "sha256": "4f6d4587313b8bce99fa18646d74140fc525536dcf8501dae969daabd6033f1d"
+  },
+  "stills": [
+    {
+      "file": "before-after.jpg",
+      "source_time": 69.3
+    },
+    {
+      "file": "subtitles.jpg",
+      "source_time": 17.7
+    },
+    {
+      "file": "cuda-card.jpg",
+      "source_time": 86.5
+    }
+  ],
+  "finished_gallery": [
+    {
+      "file": "finished-frames/02-leadership.jpg",
+      "source_time": 15.0,
+      "label": "Leadership profiles",
+      "role": "edited_reference"
+    },
+    {
+      "file": "finished-frames/04-earnings.jpg",
+      "source_time": 30.0,
+      "label": "Results card",
+      "role": "edited_reference"
+    },
+    {
+      "file": "finished-frames/05-profile.jpg",
+      "source_time": 35.0,
+      "label": "Speaker label",
+      "role": "edited_reference"
+    },
+    {
+      "file": "finished-frames/06-chart.jpg",
+      "source_time": 40.0,
+      "label": "Chart and speaker inset",
+      "role": "edited_reference"
+    },
+    {
+      "file": "finished-frames/07-switching-cost.jpg",
+      "source_time": 69.3,
+      "label": "Process diagram",
+      "role": "edited_reference"
+    }
+  ],
+  "source_reference": {
+    "file": "source-reference.jpg",
+    "source_time": 69.3,
+    "role": "source",
+    "compares_to": "finished-frames/07-switching-cost.jpg"
+  }
+}

@@ -1,0 +1,7 @@
+Case media terms
+
+JPG/MP4 files in this directory, and the footage, audio and content within them, are author-supplied reference media. They are excluded from the repository code's MIT License.
+
+These files are provided to illustrate the reference editing workflow. Except where permitted by law or separately authorized by the relevant rights holders, no additional permission is granted for redistribution, modification, commercial reuse, voice cloning, likeness reuse or model training.
+
+Any third-party portraits, trademarks, images or other material remain subject to their owners' rights. The code license does not grant rights to that content. This notice does not claim that the project author owns every third-party element or alter existing rights in the original videos. Obtain appropriate permission before reusing media.
