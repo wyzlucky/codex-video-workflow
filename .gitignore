@@ -1,0 +1,34 @@
+# Local data, source footage, captions and accounts
+/data/
+/work/
+/uploads/
+/exports/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4v
+*.mp3
+*.wav
+*.sqlite*
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+cookies*
+credentials*
+# Python / build / editor
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+.vscode/
+
+# Explicit, author-supplied case preview only; full personal footage stays ignored
+!/docs/cases/comparison-preview.mp4
